@@ -9,6 +9,10 @@ brew install --cask open-wander/tap/ramble
 brew install --cask open-wander/tap/wander
 ```
 
+Homebrew 6.0 and later load casks from third-party taps only when they are trusted. Installing a cask by its full name, as above, trusts that cask. To trust every cask in this tap instead, run `brew trust open-wander/tap`. See [Tap Trust](https://docs.brew.sh/Tap-Trust).
+
+If `brew upgrade` reports `Refusing to load cask open-wander/tap/<name> from untrusted tap`, the cask was installed before it was trusted. Run `brew trust --cask open-wander/tap/<name>` once, then upgrade.
+
 ## Available Packages
 
 | Cask | Description |
