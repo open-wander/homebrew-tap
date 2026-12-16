@@ -1,23 +1,23 @@
 cask "wander" do
-  version "0.2.2"
+  version "0.2.3"
 
   on_macos do
     on_arm do
-      sha256 "3657dbdb6bbe78a76d2524fc81a9c80808b868e950a8163c0eca630646e1039a"
+      sha256 "c8c3026b7953bb408ca7aaf5f93e3ffa23718495f08f1866da4dcd9313654fe6"
       url "https://github.com/open-wander/wander/releases/download/wander-v#{version}/wander_#{version}_darwin_arm64.zip"
     end
     on_intel do
-      sha256 "8874c2fc35e654b98ebb8187b432cb9fc2a8d767304d32186e86ff39896b96a1"
+      sha256 "3aea0fb2c88dc3ed7ed316547182f97c51d9a4895d2731baec4acfcaa467d2b3"
       url "https://github.com/open-wander/wander/releases/download/wander-v#{version}/wander_#{version}_darwin_amd64.zip"
     end
   end
   on_linux do
     on_arm do
-      sha256 "f532d3d67c7427d28706fca4b9d242f471b09a09ad6c222c03991d42dc2c335a"
+      sha256 "aed640f8a69eeaafb51a4568ee66657c80c72dab97f1bda729640a89b0d114ae"
       url "https://github.com/open-wander/wander/releases/download/wander-v#{version}/wander_#{version}_linux_arm64.zip"
     end
     on_intel do
-      sha256 "8271976ba00c88a32c8632d4d79c35d83e5d864493df10cd06ed6df96d3cf93d"
+      sha256 "1e212d1675d6fd828fa3cdbf8cfc0ba37df37f3384039f136a0aba55cf22ed61"
       url "https://github.com/open-wander/wander/releases/download/wander-v#{version}/wander_#{version}_linux_amd64.zip"
     end
   end
